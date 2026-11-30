@@ -106,6 +106,11 @@
             "date": "Nov 23",
             "overview": "<p>This week we'll look at some prototyping methods for Sprint 2</p>",
             "figmaEmbed": "https://www.figma.com/slides/jK52RZA82wpAfI2Wb4ct10"
+        }, {
+            "weekNumber": 12,
+            "date": "Nov 30",
+            "overview": "<p>This week we'll look at designing for safety</p>",
+            "figmaEmbed": "https://www.figma.com/deck/CxxOK4LYYxlXKZSZyCP1du"
         }
 
     ]
