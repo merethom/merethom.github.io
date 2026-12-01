@@ -100,5 +100,14 @@
             "title": "",
             "url": ""
         }]
+    }, {
+        "weekNumber": 12,
+        "date": "Dec 4",
+        "overview": "<p>This week's class we keep working on P2.</p>",
+        "figmaEmbed": "https://www.figma.com/deck/JnItCqDvjVbm8KDf75rHzP",
+        "links": [{
+            "title": "Website building guide",
+            "url": "https://holy-camera-7e4.notion.site/Build-your-website-4290f70a809a80f6b5c2e8f2fbb6502e?source=copy_link"
+        }]
     }]
 }
