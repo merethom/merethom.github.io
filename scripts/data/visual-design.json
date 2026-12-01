@@ -109,6 +109,13 @@
                 "url": "/resources/visual-design/wk11_warmup.jpeg"
             }]
 
+        },
+        {
+            "weekNumber": 12,
+            "date": "Dec 2",
+            "overview": "<p>This week continue working on P3.</p>",
+            "figmaEmbed": "https://www.figma.com/deck/wjgaIsKlnEI8D92goLatpO"
+
         }
     ]
 }
