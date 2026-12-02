@@ -114,7 +114,11 @@
             "weekNumber": 12,
             "date": "Dec 2",
             "overview": "<p>This week continue working on P3.</p>",
-            "figmaEmbed": "https://www.figma.com/deck/wjgaIsKlnEI8D92goLatpO"
+            "figmaEmbed": "https://www.figma.com/deck/wjgaIsKlnEI8D92goLatpO",
+            "links": [{
+                "title": "Warm up activity image",
+                "url": "/resources/visual-design/project3_mockup-template.zip"
+            }]
 
         }
     ]
