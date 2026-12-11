@@ -131,6 +131,17 @@
                 "url": ""
             }]
 
+        },
+        {
+            "weekNumber": 14,
+            "date": "Dec 16 / final presentations",
+            "overview": "<p>See this slide for the presentation times.</p>",
+            "figmaEmbed": "https://www.figma.com/slides/lDj0m8Igw48FjYALbii0Wo",
+            "links": [{
+                "title": "",
+                "url": ""
+            }]
+
         }
     ]
 }
